@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Home, Bed, Bath, Square, Send, Calculator } from 'lucide-react';
 import { FormData } from '../types';
-import { bedroomOptions, bathroomOptions, getSizeRange } from '../data/propertyData';
+
 import { ApiService } from '../services/api';
 
 interface PropertyFormProps {
@@ -20,7 +20,7 @@ export const PropertyForm: React.FC<PropertyFormProps> = ({ onSubmit, loading })
 
   const [locations, setLocations] = useState<string[]>([]);
   const [locationsLoading, setLocationsLoading] = useState(true);
-  const sizeRange = getSizeRange();
+
 
   // Fetch locations from backend on component mount
   useEffect(() => {

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { PropertyForm } from './components/PropertyForm';
 import { ResultCard } from './components/ResultCard';
